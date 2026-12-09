@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Фон окна приложения (виден до первой отрисовки Compose) -->
+    <color name="app_background">#FFF5F8FF</color>
+    <!-- Фон адаптивной иконки -->
+    <color name="ic_launcher_background">#FF2F6FED</color>
+</resources>
