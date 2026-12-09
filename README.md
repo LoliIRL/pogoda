@@ -75,3 +75,17 @@ gradlew.bat :app:assembleDebug
 
 Open-Meteo — <https://open-meteo.com> (бесплатно для некоммерческого использования,
 ключ не нужен), геокодер — GeoNames. Данные кэшируются на 15 минут, чтобы не тратить лимиты API.
+
+## Отчёт по работе
+
+Готовый отчёт: `report/Otchet_Pogoda_Kiselev.docx` (формат Word, A4, Times New Roman 14, интервал 1.5).
+Текст отчёта — `report/build-report.ps1`, генератор `.docx` — `report/make-docx.ps1`
+(собирает файл напрямую в формате OOXML, Word для этого не требуется).
+
+Чтобы вставить скриншоты, положите их в `report/images/` с именами
+`01-goroda.png`, `02-pogoda-goroda.png`, `03-rayony.png` и запустите:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File report\make-docx.ps1
+```
+
