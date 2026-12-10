@@ -5,13 +5,18 @@
 # Запуск: powershell -ExecutionPolicy Bypass -File report\make-docx.ps1
 
 param(
-    [string]$OutFile = (Join-Path $PSScriptRoot 'Otchet_Pogoda_Kiselev.docx')
+    [string]$Source = 'build-report.ps1',
+    [string]$OutFile = ''
 )
+
+if ([string]::IsNullOrWhiteSpace($OutFile)) {
+    $OutFile = Join-Path $PSScriptRoot 'Otchet_Pogoda_Kiselev.docx'
+}
 
 $ErrorActionPreference = 'Stop'
 $imagesDir = Join-Path $PSScriptRoot 'images'
 $repo = 'https://github.com/LoliIRL/pogoda/blob/main'
-$src = Join-Path $PSScriptRoot 'build-report.ps1'
+$src = Join-Path $PSScriptRoot $Source
 
 $sb = New-Object System.Text.StringBuilder
 $media = New-Object System.Collections.ArrayList
