@@ -11,4 +11,6 @@ local.properties
 app/build
 # Готовые APK-файлы не храним в репозитории (это артефакт сборки)
 /dist
+# Дамп всего кода в один текстовый файл генерируется скриптом report/make-source-dump.ps1
+/Ves_kod_proekta.txt
 
